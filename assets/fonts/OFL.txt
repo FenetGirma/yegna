@@ -1,0 +1,11 @@
+Bundled fonts, all licensed under the SIL Open Font License, Version 1.1
+(https://openfontlicense.org/open-font-license-official-text/):
+
+- Noto Sans Ethiopic: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/ethiopic)
+- Nunito: Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+- Fraunces: Copyright 2020 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+- Shantell Sans: Copyright 2022 The Shantell Sans Project Authors (https://github.com/arrowtype/shantell-sans)
+
+Nunito and Fraunces are the Latin subsets (via Fontsource). Shantell Sans
+is a Latin subset of one fixed style (weight 600, informality 55), made
+with fontTools from the Google Fonts release.

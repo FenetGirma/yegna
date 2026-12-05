@@ -1,0 +1,75 @@
+name: echo
+description: "ECHO - interactive stories for recognising care vs control"
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.7
+
+# Few third-party packages: the stories work fully offline. Only the Ask
+# tab's legal assistant and the Library talk to the GBV backend.
+dependencies:
+  audioplayers: ^6.8.1
+  flutter:
+    sdk: flutter
+
+  # Legal-assistant chat in the Ask tab and the Library tab (the GBV
+  # backend; see lib/ask/chat_api.dart for its address).
+  http: ^1.5.0
+  http_parser: ^4.1.2
+  record: ^6.2.0
+  path_provider: ^2.1.5
+  url_launcher: ^6.3.2
+  file_picker: 13.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Illustrations (JPEG keeps the download small). Screens show a placeholder
+  # for any file that is missing.
+  assets:
+    - assets/images/
+    - assets/audio/selam/am/
+    - assets/audio/selam/en/
+    - assets/audio/kids/en/
+    - assets/audio/kids/am/
+
+  # All fonts are bundled so the app looks the same offline on any device.
+  fonts:
+    # Body and UI text (Latin: English, Afaan Oromoo).
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-400.ttf
+        - asset: assets/fonts/Nunito-600.ttf
+          weight: 600
+        - asset: assets/fonts/Nunito-700.ttf
+          weight: 700
+        - asset: assets/fonts/Nunito-800.ttf
+          weight: 800
+        - asset: assets/fonts/Nunito-900.ttf
+          weight: 900
+    # Display serif for big headings and the wordmark.
+    - family: Fraunces
+      fonts:
+        - asset: assets/fonts/Fraunces-600.ttf
+          weight: 600
+        - asset: assets/fonts/Fraunces-700.ttf
+          weight: 700
+    # Ethiopic script (Amharic, Tigrinya), used as fallback for both.
+    - family: NotoSansEthiopic
+      fonts:
+        - asset: assets/fonts/NotoSansEthiopic-Regular.ttf
+        - asset: assets/fonts/NotoSansEthiopic-Bold.ttf
+          weight: 700
+    # Hand-lettered words in speech bubbles (Shantell Sans, a semi-bold,
+    # slightly informal Latin-only cut; Ethiopic falls back to Noto).
+    - family: ShantellSans
+      fonts:
+        - asset: assets/fonts/ShantellSans-Bubble.ttf
+          weight: 600

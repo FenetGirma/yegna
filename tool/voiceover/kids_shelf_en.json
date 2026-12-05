@@ -1,0 +1,26 @@
+{
+  "story": "little-ones (Kids shelf)",
+  "language": "en",
+  "out": "assets/audio/kids/en",
+  "model": "eleven_v3",
+  "cast": {
+    "liya": {
+      "voice": "Laura",
+      "id": "FGY2WhTYpPnrIDTdsKH5",
+      "stability": 0.5,
+      "why": "Young, bright and upbeat: Liya, the Kids guide, greeting a child who can't read yet and reading each story's name. Warm, never shouty."
+    }
+  },
+  "lines": [
+    { "name": "shelf_hello", "speaker": "liya", "note": "Greets the child as the shelf opens.",
+      "script": "[cheerful, warm] Hi! Which story today?" },
+    { "name": "title_1", "speaker": "liya", "note": "Story 1: Meron's story, warm and a little curious.",
+      "script": "[warmly, a little curious] Meron and the sweet secret." },
+    { "name": "title_2", "speaker": "liya", "note": "Story 2.",
+      "script": "[warmly] The hug." },
+    { "name": "title_3", "speaker": "liya", "note": "Story 3.",
+      "script": "[warmly] Tell a grown-up." },
+    { "name": "title_4", "speaker": "liya", "note": "Story 4: happy.",
+      "script": "[cheerful] Everyone can play!" }
+  ]
+}
